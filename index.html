@@ -189,9 +189,9 @@
         <p class="val">github.com/DexterEcoSystem</p>
         <p data-i18n="c1p">Организация Dexter Eco System: репозитории, код и материалы экосистемы.</p>
       </a>
-      <a class="card" data-telegram-link href="https://t.me/+vQQ7zkvA4v1lZDgx">
-        <h3 data-i18n="c3t">Telegram-группа</h3>
-        <p class="val"><span data-telegram-url>t.me/+vQQ7zkvA4v1lZDgx</span></p>
+      <a class="card" href="https://t.me/+QqNnR7oTtGw5MmMx">
+        <h3 data-i18n="c3t">Telegram-чат</h3>
+        <p class="val">t.me/+QqNnR7oTtGw5MmMx</p>
         <p data-i18n="c3p">Сообщество: обсуждение проектов и обучение.</p>
       </a>
       <a class="card" data-discord-link href="https://discord.gg/hMyK8P5nV7">
@@ -221,8 +221,6 @@
   "use strict";
   const DISCORD = { ru: "https://discord.gg/VET58PT6dJ", en: "https://discord.gg/hMyK8P5nV7" };
   const DISCORD_LABEL = { ru: "discord.gg/VET58PT6dJ", en: "discord.gg/hMyK8P5nV7" };
-  const TELEGRAM = { ru: "https://t.me/+vQQ7zkvA4v1lZDgx", en: "https://t.me/+VZqVCpr4hNoyYmI5" };
-  const TELEGRAM_LABEL = { ru: "t.me/+vQQ7zkvA4v1lZDgx", en: "t.me/+VZqVCpr4hNoyYmI5" };
 
   const DICT = {
     en: {
@@ -264,7 +262,7 @@
       ghNote: "Repositories of the ecosystem live in the Dexter Eco System organisation on GitHub — names and descriptions are pulled from there.",
       ctH2: "Contacts", ctSub: "Get in touch, follow the projects or join the community.",
       c1t: "GitHub", c1p: "Dexter Eco System organisation: repositories, code and materials of the ecosystem.",
-      c3t: "Telegram group", c3p: "Community: project discussions and learning.",
+      c3t: "Telegram chat", c3p: "Community: project discussions and learning.",
       c4p: "Chat and support for ecosystem members.",
       ctaText: "Want to join the development of the ecosystem, become one of the first Dexter Typing testers or suggest your own direction?",
       ctaBtn: "Community on GitHub",
@@ -310,7 +308,7 @@
       ghNote: "Репозитории экосистемы живут в организации Dexter Eco System на GitHub — названия и описания подтягиваются оттуда.",
       ctH2: "Контакты", ctSub: "Связаться, следить за проектами или присоединиться к сообществу.",
       c1t: "GitHub", c1p: "Организация Dexter Eco System: репозитории, код и материалы экосистемы.",
-      c3t: "Telegram-группа", c3p: "Сообщество: обсуждение проектов и обучение.",
+      c3t: "Telegram-чат", c3p: "Сообщество: обсуждение проектов и обучение.",
       c4p: "Общение и поддержка участников экосистемы.",
       ctaText: "Хочешь присоединиться к развитию экосистемы, стать первым тестировщиком Dexter Typing или предложить своё направление?",
       ctaBtn: "Сообщество на GitHub",
@@ -351,8 +349,6 @@
     });
     document.querySelectorAll("[data-discord-link]").forEach(a => { a.href = DISCORD[lang]; });
     document.querySelectorAll("[data-discord-url]").forEach(el => { el.textContent = DISCORD_LABEL[lang]; });
-    document.querySelectorAll("[data-telegram-link]").forEach(a => { a.href = TELEGRAM[lang]; });
-    document.querySelectorAll("[data-telegram-url]").forEach(el => { el.textContent = TELEGRAM_LABEL[lang]; });
     document.querySelectorAll("[data-lang-btn]").forEach(b => {
       const on = b.dataset.langBtn === lang;
       b.classList.toggle("active", on);
